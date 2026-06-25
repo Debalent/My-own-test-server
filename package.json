@@ -1,0 +1,26 @@
+{
+  "name": "my-own-test-server",
+  "version": "1.0.0",
+  "description": "my dev test server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Debalent/My-own-test-server.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Debalent/My-own-test-server/issues"
+  },
+  "homepage": "https://github.com/Debalent/My-own-test-server#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
